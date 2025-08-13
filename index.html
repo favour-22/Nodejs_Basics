@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+<head>
+  <title>Data Types for Students</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #222; margin: 0; padding: 0; }
+    .container { max-width: 700px; margin: 40px auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 2px 8px #ccc; }
+    h1, h2 { color: #2a6ebd; }
+    .datatype { margin-bottom: 20px; }
+    .quiz { background: #eaf4ff; padding: 20px; border-radius: 8px; margin-top: 30px; }
+    .quiz label { display: block; margin-bottom: 10px; }
+    .result { font-weight: bold; margin-top: 10px; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Understanding Data Types</h1>
+    <p>Data types tell us what kind of data we are working with in programming. Here are some basic data types:</p>
+
+    <div class="datatype">
+      <h2>1. String</h2>
+      <p>A <b>string</b> is a sequence of characters, like words or sentences. Strings are always in quotes.</p>
+      <code>let name = "Alice";</code><br>
+      <code>let greeting = 'Hello, world!';</code><br>
+      <code>let empty = ""; // an empty string</code>
+      <ul>
+        <li><b>Example:</b> <code>let city = "London";</code></li>
+        <li><b>Example:</b> <code>let letter = 'A';</code></li>
+      </ul>
+    </div>
+
+    <div class="datatype">
+      <h2>2. Number</h2>
+      <p>A <b>number</b> can be an integer (whole number) or a decimal (floating point number).</p>
+      <code>let age = 25;</code><br>
+      <code>let price = 19.99;</code><br>
+      <code>let temperature = -5;</code><br>
+      <ul>
+        <li><b>Example:</b> <code>let score = 100;</code></li>
+        <li><b>Example:</b> <code>let pi = 3.14159;</code></li>
+      </ul>
+    </div>
+
+    <div class="datatype">
+      <h2>3. Boolean</h2>
+      <p>A <b>boolean</b> is a value that is either <code>true</code> or <code>false</code>. It is used for logical decisions.</p>
+      <code>let isStudent = true;</code><br>
+      <code>let hasLicense = false;</code>
+      <ul>
+        <li><b>Example:</b> <code>let isRaining = false;</code></li>
+        <li><b>Example:</b> <code>let passed = true;</code></li>
+      </ul>
+    </div>
+
+    <div class="datatype">
+      <h2>4. Array</h2>
+      <p>An <b>array</b> holds a list of values, which can be of any data type. Arrays are written with square brackets <code>[]</code>.</p>
+      <code>let colors = ["red", "green", "blue"];</code><br>
+      <code>let numbers = [1, 2, 3, 4, 5];</code><br>
+      <code>let mixed = ["apple", 3, true];</code>
+      <ul>
+        <li><b>Example:</b> <code>let fruits = ["apple", "banana", "cherry"];</code></li>
+        <li><b>Example:</b> <code>let emptyArray = [];</code></li>
+      </ul>
+    </div>
+
+    <div class="datatype">
+      <h2>5. Object</h2>
+      <p>An <b>object</b> stores data in key-value pairs, using curly braces <code>{}</code>. Each value can be any data type.</p>
+      <code>let person = { name: "Bob", age: 30 };</code><br>
+      <code>let car = { brand: "Toyota", year: 2020, isElectric: false };</code>
+      <ul>
+        <li><b>Example:</b> <code>let book = { title: "Math", pages: 200 };</code></li>
+        <li><b>Example:</b> <code>let student = { name: "Sara", hobbies: ["reading", "music"] };</code></li>
+      </ul>
+    </div>
+
+    <div class="datatype">
+      <h2>6. Null & Undefined</h2>
+      <p><b>Null</b> means no value (empty), and <b>undefined</b> means a variable has been declared but not given a value.</p>
+      <code>let nothing = null;</code><br>
+      <code>let notAssigned;</code>
+      <ul>
+        <li><b>Example:</b> <code>let answer = null;</code></li>
+        <li><b>Example:</b> <code>let result;</code></li>
+      </ul>
+    </div>
+
+    <div class="quiz">
+      <h2>Quick Quiz: What data type?</h2>
+      <form id="quizForm">
+        <label>1. <code>let x = false;</code>
+          <select name="q1">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <label>2. <code>let y = [1, 2, 3];</code>
+          <select name="q2">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <label>3. <code>let z = "hello";</code>
+          <select name="q3">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <label>4. <code>let a = { city: "Paris", country: "France" };</code>
+          <select name="q4">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <label>5. <code>let b = null;</code>
+          <select name="q5">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <label>6. <code>let c;</code>
+          <select name="q6">
+            <option value="">Select</option>
+            <option value="String">String</option>
+            <option value="Number">Number</option>
+            <option value="Boolean">Boolean</option>
+            <option value="Array">Array</option>
+            <option value="Object">Object</option>
+            <option value="Null">Null</option>
+            <option value="Undefined">Undefined</option>
+          </select>
+        </label>
+        <button type="button" onclick="checkQuiz()">Check Answers</button>
+      </form>
+      <div class="result" id="quizResult"></div>
+    </div>
+  </div>
+  <script>
+    function checkQuiz() {
+      const form = document.getElementById('quizForm');
+      const answers = [form.q1.value, form.q2.value, form.q3.value, form.q4.value, form.q5.value, form.q6.value];
+      const correct = ['Boolean', 'Array', 'String', 'Object', 'Null', 'Undefined'];
+      let score = 0;
+      for (let i = 0; i < correct.length; i++) {
+        if (answers[i] === correct[i]) score++;
+      }
+      document.getElementById('quizResult').textContent = `You got ${score} out of 6 correct!`;
+    }
+  </script>
+</body>
+</html>
+
